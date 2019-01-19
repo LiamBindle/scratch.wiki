@@ -1,5 +1,5 @@
 [Home](https://github.com/LiamBindle/scratch/wiki/Building-GEOS-Chem-with-CMake)
-
+***
 [Quickstart](https://github.com/LiamBindle/scratch/wiki/Quickstart)
 
 [Detailed Instructions](https://github.com/LiamBindle/scratch/wiki/Detailed-Build-Instructions)
