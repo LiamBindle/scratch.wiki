@@ -55,13 +55,19 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    cmake -DRUNDIR=/home/liam/rundirs/gchp_standard .
    ```
 
-4. Build GCHP.
+4. Set the path to GCHP's third-party libraries.
+
+   ```
+   cmake -DTHIRD_PARTY=/home/liam/gchp_thirdparty .
+   ```
+
+5. Build GCHP.
 
    ```
    make -j
    ```
 
-5. Install the `geos` executable to your run directory.
+6. Install the `geos` executable to your run directory.
 
    ```
    make install
@@ -70,7 +76,6 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
 
 ## Directories used in this guide
 
-For GEOS-Chem Classic:
 | Directory | Description |
 | :--- | :--- |
 | `~/geos-chem` | The [GEOS-Chem source code](https://github.com/LiamBindle/geos-chem). |
@@ -78,3 +83,5 @@ For GEOS-Chem Classic:
 | `~/build-dir` | The build directory. This is where CMake saves configuration settings and compiled object files. |
 |`~/rundirs/geosfp_4x5_standard` | A normal GEOS-Chem Classic run directory. |
 |`~/rundirs/gchp_standard` | A normal GCHP run directory. |
+|`~/gchp_thirdparty` | The directory where GCHP's third-party libraries are *installed*. It should contain `include/` and `lib/` which have ESMF, MAPL, and FVdycore module files and libraries. |
+
