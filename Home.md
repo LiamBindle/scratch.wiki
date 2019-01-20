@@ -1,7 +1,17 @@
 # Building GEOS-Chem with CMake
-_TODO:_ Motivate the CMake build system. A quick overview of CMake. An overview of the benefits.
+
+**Building GEOS-Chem with CMake is still a WIP.**
 
 For the status of different run directories see [here](https://github.com/LiamBindle/scratch/projects/2).
 
+For a list of tasks that I'm currently working on see [here](https://github.com/LiamBindle/scratch/projects/2).
+
+*<Placeholder: motivate the CMake build system>*
+
+*<Placeholder: quick overview of CMake>*
+
+*<Placeholder: benefits of the CMake build system>*
+
 ![](https://github.com/LiamBindle/scratch/blob/master/gchp-710.gif?raw=true)
-*Note*: This is about 20x speed.
+
+**Note**: The gif above is sped up by ~20x.
