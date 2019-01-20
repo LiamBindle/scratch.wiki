@@ -1,37 +1,71 @@
 # Building GEOS-Chem
 This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Make sure you have reviewed the [Requirements](https://github.com/LiamBindle/scratch/wiki/Requirements) before continuing with this guide. Some people might find the [Basic usage of "cmake"](https://github.com/LiamBindle/scratch/wiki/CMake-Crash-Course#basic-usage-of-cmake) helpful, but it is not necessary. Descriptions of the directories used in this guide can be found at the [bottom](https://github.com/LiamBindle/scratch/wiki/Quickstart#directories-used-in-this-guide).
 
-## GEOS-Chem Classic
-1. Make sure you have satisfied the [Requirements](https://github.com/LiamBindle/scratch/wiki/Requirements).
-2. Go to your build directory.
+**Note**: If at any point you want to restart, just delete everything in your build directory (i.e. `rm -rf ~/build-dir/*`).
+
+## Building GEOS-Chem Classic
+1. Go to your build directory.
    ```
    cd ~/build-dir
    ```
-3. Initialize the build directory. 
+2. Initialize the build directory, telling CMake where the source code is. 
 
    ```
    cmake ~/geos-chem
    ```
    This will return an error message saying the run directory has not been set.
 
-4. Set the run directory (variable name: `RUNDIR`).
+3. Set the run directory (variable name: `RUNDIR`).
 
    ```
    cmake -DRUNDIR=/home/liam/rundirs/geosfp_4x5_standard .
    ```
-   There should be no error messages. At this point, CMake has populated `~/build-dir` with the build file that will compile GEOS-Chem.
+   There shouldn't be any error messages. At this point, CMake has populated `~/build-dir` with the build file that will compile GEOS-Chem.
 
-5. Build GEOS-Chem.
+4. Build GEOS-Chem.
 
    ```
    make -j
    ```
 
-6. Install the `geos` executable in your run directory.
+5. Install the `geos` executable to your run directory.
 
    ```
    make install
    ```
+## Building GCHP
+
+1. Go to your build directory.
+
+   ```
+   cd ~/build-dir
+   ```
+   **Note**: you can reuse `~/build-dir` or make a new one (it doesn't matter).
+
+2. Initialize the build directory (if you haven't already). 
+
+   ```
+   cmake ~/geos-chem
+   ```
+
+3. Set the run directory.
+
+   ```
+   cmake -DRUNDIR=/home/liam/rundirs/gchp_standard .
+   ```
+
+4. Build GCHP.
+
+   ```
+   make -j
+   ```
+
+5. Install the `geos` executable to your run directory.
+
+   ```
+   make install
+   ```
+
 
 ## Directories used in this guide
 
