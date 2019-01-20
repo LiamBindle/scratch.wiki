@@ -1,5 +1,3 @@
-
-## Basic usage of "cmake"
 The "cmake" executable is used like so
 ```
 cmake [<arguments>] <path to source code | path to build directory>
