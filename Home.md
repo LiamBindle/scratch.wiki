@@ -2,7 +2,9 @@
 
 ## Overview
 *<Placeholder: motivate the CMake build system>*
+
 *<Placeholder: quick overview of CMake>*
+
 *<Placeholder: benefits of the CMake build system>*
 
 ![](https://github.com/LiamBindle/scratch/blob/master/gchp-710.gif?raw=true)
