@@ -20,7 +20,9 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    ```
    cmake -DRUNDIR=/home/liam/rundirs/geosfp_4x5_standard .
    ```
-   There shouldn't be any error messages. At this point, CMake has populated `~/build-dir` with the build file that will compile GEOS-Chem.
+   **Note**: The trailing "`.`" tells is important. It tells CMake that the current directory is the build directory.
+
+   At this point, CMake has populated `~/build-dir` with the build file that will compile GEOS-Chem.
 
 4. Build GEOS-Chem.
 
@@ -40,7 +42,7 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    ```
    cd ~/build-dir
    ```
-   **Note**: you can reuse `~/build-dir` or make a new one (it doesn't matter).
+   **Note**: You can reuse `~/build-dir` or make a new one (it doesn't matter).
 
 2. Initialize the build directory (if you haven't already). 
 
