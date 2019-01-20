@@ -1,4 +1,4 @@
-**Building GEOS-Chem with CMake is still a WIP.**
+**Building GEOS-Chem with CMake is still a work in progress.**
 
 ## Overview
 *<Placeholder: motivate the CMake build system>*
