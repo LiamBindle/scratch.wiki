@@ -1,9 +1,7 @@
-## Software
-- Standard GEOS-Chem requirements (see [here](http://wiki.seas.harvard.edu/geos-chem/index.php/Minimum_system_requirements_for_GEOS-Chem)).
 - [CMake](https://cmake.org/download/#latest) (version 3.5 or higher)
+- Updated GEOS-Chem source code: https://github.com/LiamBindle/geos-chem
 
-## Source code
-- GEOS-Chem source code (with the CMake updates): https://github.com/LiamBindle/geos-chem
-- GCHP source code (with the CMake updates): https://github.com/LiamBindle/gchp
+#### For GCHP
 
-   **Note**: The GCHP source code should be cloned as a subdirectory of the GEOS-Chem source code (just as you would for the standard GCHP).
+- Updated GCHP source code: https://github.com/LiamBindle/gchp. Clone this as a subdirectory of the GEOS-Chem source code.
+- Prebuilt third-party libraries for GCHP (ESMF, MAPL, and FVdycore). See [here](https://github.com/LiamBindle/gchp_thirdparty).
