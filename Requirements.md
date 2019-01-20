@@ -1,5 +1,5 @@
 ## Software
-- The standard GEOS-Chem requirements (see [here](http://wiki.seas.harvard.edu/geos-chem/index.php/Minimum_system_requirements_for_GEOS-Chem)).
+- Standard GEOS-Chem requirements (see [here](http://wiki.seas.harvard.edu/geos-chem/index.php/Minimum_system_requirements_for_GEOS-Chem)).
 - [CMake](https://cmake.org/download/#latest) (version 3.5 or higher)
 
 ## Source code
