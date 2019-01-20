@@ -34,6 +34,9 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    ```
    make install
    ```
+
+***
+
 ## Building GCHP
 
 1. Go to your build directory.
@@ -73,6 +76,7 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    make install
    ```
 
+***
 
 ## Directories used in this guide
 
