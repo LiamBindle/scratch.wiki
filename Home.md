@@ -19,7 +19,7 @@ This is the current documentation for building GEOS-Chem with CMake. This projec
 |:---|:---|
 |**GEOS-Chem fork** | https://github.com/LiamBindle/geos-chem|
 |**GCHP fork** | https://github.com/LiamBindle/gchp|
-|**Automated GCHP builds** | https://github.com/LiamBindle/gchp_autobuild |
+|**Automated GCHP/third-party builds** | https://github.com/LiamBindle/gchp_autobuild |
 |**Documentation** | https://github.com/LiamBindle/scratch|
 |**Todo list** | https://github.com/LiamBindle/scratch/projects/1 |
 |**Run directories testing statuses** | https://github.com/LiamBindle/scratch/projects/2 |
