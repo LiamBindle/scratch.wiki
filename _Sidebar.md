@@ -1,3 +1,5 @@
+#### Documentation
+
 [**Home**](https://github.com/LiamBindle/scratch/wiki)
 
 [**Requirements**](https://github.com/LiamBindle/scratch/wiki/Requirements)
@@ -9,6 +11,8 @@
 [**GCHP's third-party libraries**](https://github.com/LiamBindle/scratch/wiki/GCHP%27s-third-party-libraries)
 
 [**FAQ**](https://github.com/LiamBindle/scratch/wiki/FAQ)
+
+#### Project Status
 
 [**Run directory statuses**](https://github.com/LiamBindle/scratch/projects/2)
 
