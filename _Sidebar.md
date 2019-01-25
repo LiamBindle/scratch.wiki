@@ -10,6 +10,8 @@
 
 [**FAQ**](https://github.com/LiamBindle/scratch/wiki/FAQ)
 
-[**Status of run directories**](https://github.com/LiamBindle/scratch/projects/2)
+[**Run directory statuses**](https://github.com/LiamBindle/scratch/projects/2)
+
+[**Compiler support statuses**](https://github.com/LiamBindle/scratch/projects/2)
 
 [**Current tasks**](https://github.com/LiamBindle/scratch/projects/1)
