@@ -9,7 +9,7 @@ Currently, I'm working to get this project to a point where other people can try
 
 ![](https://github.com/LiamBindle/scratch/blob/master/gchp-710.gif?raw=true)
 
-**Note**: The gif above is sped up by ~20x.
+**Note**: The gif above is sped up by ~20x (original build time was ~5 min).
 
 
 ## Links
