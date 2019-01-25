@@ -12,7 +12,7 @@
 
 [**FAQ**](https://github.com/LiamBindle/scratch/wiki/FAQ)
 
-#### Project Status
+#### Project Management
 
 [**Run directory statuses**](https://github.com/LiamBindle/scratch/projects/2)
 
