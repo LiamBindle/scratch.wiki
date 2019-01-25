@@ -6,7 +6,7 @@
 
 [**Basic usage of "cmake"**](https://github.com/LiamBindle/scratch/wiki/Basic-usage-of-%22cmake%22)
 
-[**GCHP's third-party libraries"**](https://github.com/LiamBindle/scratch/wiki/GCHP%27s-third-party-libraries)
+[**GCHP's third-party libraries**](https://github.com/LiamBindle/scratch/wiki/GCHP%27s-third-party-libraries)
 
 [**FAQ**](https://github.com/LiamBindle/scratch/wiki/FAQ)
 
