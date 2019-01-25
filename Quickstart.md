@@ -3,7 +3,7 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
 **Note**: If at any point you want to restart, just delete everything in your build directory (i.e. `rm -rf ~/build-dir/*`).
 
 ## Building GEOS-Chem Classic
-1. Go to your build directory.
+1. Go to your build directory. See the [FAQ](https://github.com/LiamBindle/scratch/wiki/FAQ#what-is-a-build-directory) if you are not sure what a build-directory is.
    ```
    cd ~/build-dir
    ```
