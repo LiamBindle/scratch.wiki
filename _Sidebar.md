@@ -1,8 +1,8 @@
 [Home](https://github.com/LiamBindle/scratch/wiki)
 
-[Quickstart](https://github.com/LiamBindle/scratch/wiki/Quickstart)
-
 [Requirements](https://github.com/LiamBindle/scratch/wiki/Requirements)
+
+[Quickstart](https://github.com/LiamBindle/scratch/wiki/Quickstart)
 
 [Basic usage of "cmake"](https://github.com/LiamBindle/scratch/wiki/Basic-usage-of-%22cmake%22)
 
