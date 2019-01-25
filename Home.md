@@ -1,6 +1,6 @@
 **Building GEOS-Chem with CMake is still a work in progress.**
 
-This is the current documentation for building GEOS-Chem with CMake. The forks off the official GEOS-Chem repositories are https://github.com/LiamBindle/geos-chem and https://github.com/LiamBindle/gchp, and are **still a work in progress**. This project is where I'm putting documentation and project management things for the time being. This is so that the forks contain only essential commits. 
+This is the current documentation for building GEOS-Chem with CMake. This projects forks https://github.com/LiamBindle/geos-chem and https://github.com/LiamBindle/gchp, and are both **still works in progress**. This scratch project is where I'm putting documentation and project management things for the time being. This is so the forks contain only essential commits. 
 
 ## Overview
 *<Placeholder: motivate the CMake build system>*
