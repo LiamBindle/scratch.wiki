@@ -87,5 +87,5 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
 | `~/build-dir` | The build directory. This is where CMake saves configuration settings and compiled object files. |
 |`~/rundirs/geosfp_4x5_standard` | A normal GEOS-Chem Classic run directory. |
 |`~/rundirs/gchp_standard` | A normal GCHP run directory. |
-|`~/gchp_thirdparty` | The directory where GCHP's third-party libraries are *installed*. It should contain `include/` and `lib/` which have ESMF, MAPL, and FVdycore module files and libraries. Pre-built libraries for certain compilers can be downloaded [here](https://github.com/LiamBindle/gchp_autobuild/releases) or built from source with the [GCHP autobuild](https://github.com/LiamBindle/gchp_autobuild). |
+|`~/gchp_thirdparty` | The directory where GCHP's third-party libraries are *installed*. It should contain `include/` and `lib/` which have ESMF, MAPL, and FVdycore module files and libraries. Pre-built libraries for certain compilers can be downloaded [here](https://github.com/LiamBindle/gchp_autobuild/releases) or built from source with the [GCHP autobuild project](https://github.com/LiamBindle/gchp_autobuild). |
 
