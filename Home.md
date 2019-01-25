@@ -11,7 +11,7 @@ GEOS-Chem will build with CMake for `geosfp_4x5_standard/` and `gchp_standard/` 
 
 
 ## Current work in brief
-Currently, I'm working to get this project to a point where other people can try it to provide feedback and recommend improvements. The last things I need to do before this point are check that GCHP builds and runs with all the major Intel and GCC compiler version, and build the pre-built third-party libraries for GCHP. 
+I'm working to get this project to a point where other people can try it to provide feedback and recommend improvements. The last things I need to do before this point are check that GCHP builds and runs with all the major Intel and GCC compiler version, and build the pre-built third-party libraries for GCHP. 
 
 
 ## Links
