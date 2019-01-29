@@ -1,9 +1,9 @@
 **Building GEOS-Chem with CMake is still a work in progress.**
 
-This is the current documentation for building GEOS-Chem with CMake. It's sparse because there is still quite a bit to do, but it should be enough to get an overview of the project. This project's forks are https://github.com/LiamBindle/geos-chem and https://github.com/LiamBindle/gchp, and are both **still works in progress**. This scratch project is where I'm putting documentation and project management things for the time being so that the forks contain only essential commits. 
+This is the current documentation for building GEOS-Chem with CMake. It's quite sparse but it should be enough for an overview of the project. My forks are https://github.com/LiamBindle/geos-chem and https://github.com/LiamBindle/gchp, but keep in mind that these are both **still works in progress**. This scratch project is where I'm putting documentation and project management things for the time being so that the forks contain only essential commits. 
 
 ## Project status in brief
-GEOS-Chem will build with CMake for `geosfp_4x5_standard/` and `gchp_standard/` run directories using Intel 17.0.5 compilers. The executables run to completion without crashing, but their output *has not* been checked. Other run directories such as `merra2_2x25_tropchem/` build successfully (see [Run directory statuses](https://github.com/LiamBindle/scratch/projects/2)) and support for other compilers is implemented (see [Compiler support statuses](https://github.com/LiamBindle/scratch/projects/3)), but the executables have not been checked for runtime errors.
+Currently, GEOS-Chem will build with CMake for `geosfp_4x5_standard/` and `gchp_standard/` run directories using Intel 17 compilers. The executables run to completion without crashing, but their output *has not* been checked. Other run directories such as `merra2_2x25_tropchem/` build successfully (see [Run directory statuses](https://github.com/LiamBindle/scratch/projects/2)) and support for other compilers is implemented (see [Compiler support statuses](https://github.com/LiamBindle/scratch/projects/3)), but the executables have not been checked for runtime errors.
 
 ![](https://github.com/LiamBindle/scratch/blob/master/gchp-710.gif?raw=true)
 
@@ -11,7 +11,7 @@ GEOS-Chem will build with CMake for `geosfp_4x5_standard/` and `gchp_standard/` 
 
 
 ## Current work in brief
-I'm working to get this project to a point where other people can try it to provide feedback and recommend improvements. The last things I need to do before this point are check that GCHP builds and runs with all the major Intel and GCC compiler version, and build the pre-built third-party libraries for GCHP. 
+I'm almost at the point where other people can try building GEOS-Chem with CMake. I still need to double check that GCHP builds with the major GCC and Intel compiler releases and run diff tests. 
 
 
 ## Links
