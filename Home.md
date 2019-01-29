@@ -3,7 +3,7 @@
 This is the current documentation for building GEOS-Chem with CMake. It's pretty sparse but it should be enough for an overview of the project. My forks are https://github.com/LiamBindle/geos-chem and https://github.com/LiamBindle/gchp, and the development branches are `feature/cmake-gchp`. This scratch project is where I'm putting documentation and project management things for the time being so that the forks contain only essential commits. 
 
 ## Project status in brief
-Currently, GEOS-Chem Classic and GCHP can be built with CMake for some run directories (see [Run directory statuses](https://github.com/LiamBindle/scratch/projects/2)). I have verified that executables built for `geosfp_4x5_standard/` and `gchp_standard/` run directories run without crashing, but I have not verified their output with a diff test. Support for GCC compilers is implemented but I still need to check the executables for runtime errors (see [Compiler support statuses](https://github.com/LiamBindle/scratch/projects/3)).
+Currently, GEOS-Chem Classic and GCHP can be built with CMake for certain run directories (see [Run directory statuses](https://github.com/LiamBindle/scratch/projects/2)). I have verified that executables built for `geosfp_4x5_standard/` and `gchp_standard/` run directories run without crashing, but I have not verified their output with a diff test. Support for GCC compilers is implemented but I still need to check the executables for runtime errors (see [Compiler support statuses](https://github.com/LiamBindle/scratch/projects/3)).
 
 ![](https://github.com/LiamBindle/scratch/blob/master/gchp-710.gif?raw=true)
 
