@@ -12,4 +12,4 @@ Variables specify things like the location of your run directory. Below are the 
 
 *Note*: The trailing "`.`" in indicates the current directory is the build directory.
 
-Variables are saved in `CMakeCache.txt` which is found in the build directory. This file is generated when `cmake` is run in a new build directory and is updated by all subsequent `cmake` commands.
+Variables are saved in `CMakeCache.txt` which is found in the build directory. This file is generated when `cmake` is run in a new build directory and is updated by all subsequent `cmake` commands (i.e. variables are persistent).
