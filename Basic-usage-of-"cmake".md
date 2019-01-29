@@ -3,7 +3,7 @@ The "cmake" executable is used like so
 cmake [<arguments>] <path to source code | path to build directory>
 ```
 
-We use variables to set things such as the location of your run directory. Below are the commands for working with variables.
+Variables specify things like the location of your run directory. Below are the commands for working with variables.
 
 | Action | Command |
 | :--- | :--- |
