@@ -58,7 +58,7 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    cmake -DRUNDIR=/home/liam/rundirs/gchp_standard .
    ```
 
-4. Set the path to GCHP's third-party libraries.
+4. Set the path to GCHP's third-party libraries. See [Requirements](https://github.com/LiamBindle/scratch/wiki/Requirements) for more information.
 
    ```
    cmake -DTHIRD_PARTY=/home/liam/gchp_thirdparty .
