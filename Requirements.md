@@ -10,7 +10,7 @@
 ### For GCHP
 
 3. The updated GCHP source code ([here](https://github.com/LiamBindle/gchp)) cloned as a subdirectory of the GEOS-Chem source code.
-4. Prebuilt "third-party" libraries for GCHP. These are all the `*.a`, `*.mod`, `*.h`, and `*.inc` files that are build when ESMF, MAPL, and FVdycore are compiled. See below for a more detailed explanation.
+4. Prebuilt "third-party" libraries for GCHP. These are all the `*.a`, `*.mod`, `*.h`, and `*.inc` files that are built when ESMF, MAPL, and FVdycore are compiled. See below for a more detailed explanation.
 
 #### Prebuilt "third-party" libraries for GCHP
 Currently, the CMake build system is not set up to build ESMF, MAPL, FVdycore, or the registry files because other forks are working on major structural changes to these directories. For the time being, copy all `*.a`, `*.mod`, `*.h`, and `*.inc` files from a previous GCHP build to some directory which we will point CMake to. The `.a` files should go in `${THIRDPARTY}/lib`, while the `*.mod`, `*.h`, and `*.inc` files should go in `${THIRDPARTY}/include`. 
