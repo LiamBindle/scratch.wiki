@@ -10,7 +10,7 @@
 ### For GCHP
 
 3. The updated GCHP source code ([here](https://github.com/LiamBindle/gchp)) cloned as a subdirectory of the GEOS-Chem source code.
-4. Prebuilt "third-party" libraries for GCHP. These are the `*.a`, `*.mod`, `*.h`, and `*.inc` files for ESMF, MAPL, and FVdycore, from a previous build of GCHP. See below for a more detailed explanation.
+4. Prebuilt "third-party" libraries for GCHP. These are the `*.a`, `*.mod`, `*.h`, and `*.inc` files for ESMF, MAPL, FVdycore, and Registry from a previous build of GCHP. See below for a more detailed explanation.
 
 #### Prebuilt "third-party" libraries for GCHP
 **This is probably the most complicated step, and it's only a temporary workaround**
