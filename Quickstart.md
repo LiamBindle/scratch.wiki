@@ -7,7 +7,7 @@ This is a quickstart guide to building GEOS-Chem Classic and GCHP with CMake. Ma
    ```
    cd ~/build-dir
    ```
-2. Initialize the build directory, telling CMake where the source code is. 
+2. Initialize the build directory, telling CMake where the source code is (where you cloned https://github.com/LiamBindle/geos-chem.git). 
 
    ```
    cmake ~/geos-chem
