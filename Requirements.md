@@ -13,6 +13,8 @@
 4. Prebuilt "third-party" libraries for GCHP. These are the `*.a`, `*.mod`, `*.h`, and `*.inc` files for ESMF, MAPL, and FVdycore, from a previous build of GCHP. See below for a more detailed explanation.
 
 #### Prebuilt "third-party" libraries for GCHP
+**This is probably the most complicated step, and it's only a temporary workaround**
+
 Currently, the CMake build system is not set up to build ESMF, MAPL, FVdycore, or the registry files because these directories are undergoing major structural changes on other forks. For the time being, we will copy all the important files from their compilation to a directory that CMake can use.
 
 **TODO: explain how to do this.**
