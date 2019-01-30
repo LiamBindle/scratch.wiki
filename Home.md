@@ -16,7 +16,7 @@ I'm almost at the point where other people can try building GEOS-Chem with CMake
 #### If you want to try it
 If you do want to try it out, I'd recommend starting with building GEOS-Chem Classic. GCHP builds the exact same way but requires you set up a directory with ESMF, MAPL, FVdycore, and Registry installation files (`.a`, `.h`, `.mod`, and `.inc` files) in it. This is a temporary measure so that I could make headway on the GCHP build system without waiting for the new MAPL to be merged or the fate of ESMF be determined (as an internal or external dependency). See the [Requirements](https://github.com/LiamBindle/scratch/wiki/Requirements) for more details.
 
-**I'm making no guarantees that anything is portable yet.**
+I have designed the new build system to be simple, flexible, and portable, but I have only tried it on a couple machines I have access to. Therefore, **I'm making no guarantees that anything is portable yet.**
 
 
 ## Links
