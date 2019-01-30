@@ -10,7 +10,7 @@
 
 *** 
 
-#### How to get prebuilt "third-party" libraries for GCHP
+#### How to get prebuilt "third-party" libraries for GCHP by scraping a previous GCHP build on your machine
 Currently, the CMake build system is not set up to build ESMF, MAPL, FVdycore, or the registry files because these directories are undergoing major structural changes on other forks. For the time being, we will copy all the important files from their compilation to a directory that CMake can use.
 
 The easiest way to obtain these files is to get them from a previous GCHP build. I have been working with GEOS-Chem version 12.0.3, but similar version numbers should be okay. I have written a short script called [scrape_gchp_thirdparty.sh](https://raw.githubusercontent.com/LiamBindle/scratch/master/scrape_gchp_thirdparty.sh) to aid with this. To run it do the following
