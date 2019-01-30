@@ -15,7 +15,7 @@ Currently, the CMake build system is not set up to build ESMF, MAPL, FVdycore, o
 
 The easiest way to obtain these files is to get them from a previous GCHP build. I have been working with GEOS-Chem version 12.0.3, but similar version numbers should be okay. I have written a short script called [scrape_gchp_thirdparty.sh](https://raw.githubusercontent.com/LiamBindle/scratch/master/scrape_gchp_thirdparty.sh) to aid with this. To run it do the following
 
-1. Go to a GCHP subdirectory **which you have already built** (e.g. `~/Code.GCHP.v12.0.3`).
+1. Go to a GCHP subdirectory **which you have already built** (e.g. `~/Code.GCHP.12.0.3`; an official GEOS-Chem release **not my fork**).
    ```
    cd ~/Code.GCHP.12.0.3/GCHP
    ```
