@@ -1,5 +1,7 @@
 ### What is a build-directory?
-TODO
+**TODO**: explain what this is. 
+
+*Don't use the source code as the build directory.*
 
 ### How do I see the compiler commands?
 ```
