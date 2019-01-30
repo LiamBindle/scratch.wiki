@@ -22,7 +22,6 @@ If you do want to try it out, I'd recommend starting with building GEOS-Chem Cla
 |:---|:---|
 |**GEOS-Chem fork** | https://github.com/LiamBindle/geos-chem|
 |**GCHP fork** | https://github.com/LiamBindle/gchp|
-|**Automated GCHP/third-party builds** | https://github.com/LiamBindle/gchp_autobuild |
 |**Documentation** | https://github.com/LiamBindle/scratch/wiki|
 |**Todo list** | https://github.com/LiamBindle/scratch/projects/1 |
 |**Run directories statuses** | https://github.com/LiamBindle/scratch/projects/2 |
