@@ -18,7 +18,7 @@ If you want to try it out, I'd recommend starting with building GEOS-Chem Classi
 
 I have designed the new build system to be simple, flexible, and portable, but I have only tried it on a couple machines I have access to. Therefore, **I'm making no guarantees that anything is portable yet.**
 
-That being said, please feel free to email me if you run into problems, or need clarification on how I've set something up. 😄 
+That being said, please feel free to email me if you run into problems, or need clarification on how I've set something up.
 
 
 ## Links
